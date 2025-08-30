@@ -1,0 +1,82 @@
+[
+  {
+    "id": "p1",
+    "name": "Guantes GN102",
+    "price": 59.9,
+    "isAvailable": true,
+    "category": "gloves",
+    "image": "/img/gn102.jpg"
+  },
+  {
+    "id": "p2",
+    "name": "Casco CS433",
+    "price": 79.9,
+    "isAvailable": false,
+    "category": "headgear",
+    "image": "/img/cs433.jpg"
+  },
+  {
+    "id": "p3",
+    "name": "Bolsa AC990",
+    "price": 24.5,
+    "isAvailable": true,
+    "category": "bag",
+    "image": "/img/ac990.jpg"
+  },
+  {
+    "id": "p4",
+    "name": "Gafas GF210",
+    "price": 29.9,
+    "isAvailable": true,
+    "category": "eyewear",
+    "image": "/img/gf210.jpg"
+  },
+  {
+    "id": "p5",
+    "name": "Botas BT501",
+    "price": 119.0,
+    "isAvailable": true,
+    "category": "boots",
+    "image": "/img/bt501.jpg"
+  },
+  {
+    "id": "p6",
+    "name": "Casco CS200",
+    "price": 49.0,
+    "isAvailable": true,
+    "category": "headgear",
+    "image": "/img/cs200.jpg"
+  },
+  {
+    "id": "p7",
+    "name": "Guantes GN100",
+    "price": 19.9,
+    "isAvailable": false,
+    "category": "gloves",
+    "image": "/img/gn100.jpg"
+  },
+  {
+    "id": "p8",
+    "name": "Bolsa AC1000",
+    "price": 18.0,
+    "isAvailable": true,
+    "category": "bag",
+    "image": "/img/ac1000.jpg"
+  },
+  {
+    "id": "p9",
+    "name": "Rodilleras RD1",
+    "price": 15.0,
+    "isAvailable": true,
+    "category": "pads",
+    "image": "/img/rd1.jpg"
+  },
+  {
+    "id": "p10",
+    "name": "Cinturón CT9",
+    "price": 12.5,
+    "isAvailable": true,
+    "category": "belt",
+    "image": "/img/ct9.jpg"
+  }
+]

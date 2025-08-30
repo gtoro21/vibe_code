@@ -1,0 +1,9 @@
+:root {
+  --brown: #5c4033;
+  --light-brown: #8d6e63;
+  --beige: #f5f5dc;
+}
+body { background-color: #fffdf9; color: var(--brown); }
+a { text-decoration: none; }
+.btn-brown { color: #fff; background-color: var(--brown); border: none; }
+.btn-brown:hover { background-color: var(--light-brown); }
